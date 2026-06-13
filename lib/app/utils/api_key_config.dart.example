@@ -1,0 +1,13 @@
+// Template for api_key_config.dart
+//
+// 1. Copy this file to: api_key_config.dart  (same folder)
+// 2. Replace YOUR_GEMINI_API_KEY with your own key from
+//    https://aistudio.google.com/app/apikey
+//
+// The real api_key_config.dart is git-ignored so your key is never committed.
+
+class ApiKeyConfig {
+  static const String apiKey = 'YOUR_GEMINI_API_KEY';
+  static const String url =
+      'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent';
+}
